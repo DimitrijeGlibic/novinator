@@ -27,19 +27,19 @@ const posts = {
     },
     {
       author: { name: "Novinator", score: 4.6, photo: "logo192.png" },
-      title: "Null Island: ostrvo koje ne postoji",
+      title: "Null Island: ovde počinje svaka mapa",
       content: [
         {
           title: "0° i 0°",
-          text: "Na nultoj geografskoj širini i dužini, u Gvinejskom zalivu, nema kopna. Tamo je samo okean.",
+          text: "Tu se u Gvinejskom zalivu sreću ekvator i Grinič. Od te tačke se meri ceo svet.",
         },
         {
           title: "Bova",
-          text: "Na tom mestu je usidrena meteorološka bova koja meri vreme i temperaturu mora.",
+          text: "Jedini stanovnik je meteorološka bova. Javlja kakvo je vreme i koliko je toplo more.",
         },
         {
-          title: "Greška u mapama",
-          text: "Kad aplikacija ne zna gde je nešto, često ga stavi na 0, 0. Zato se tamo nakupi mnogo podataka.",
+          title: "Puno gostiju",
+          text: "Kad aplikacija ne zna gde je nešto, pošalje ga na 0, 0. Zato je to jedna od najposećenijih tačaka na mapi.",
         },
       ],
       theme: {
@@ -97,19 +97,19 @@ const posts = {
     },
     {
       author: { name: "Novinator", score: 4.6, photo: "logo192.png" },
-      title: "Null Island: the island that isn't there",
+      title: "Null Island: where every map begins",
       content: [
         {
           title: "0° and 0°",
-          text: "At zero latitude and zero longitude, in the Gulf of Guinea, there is no land. Only ocean.",
+          text: "Here, in the Gulf of Guinea, the equator meets Greenwich. The whole world is measured from this point.",
         },
         {
           title: "A buoy",
-          text: "A weather buoy is moored there, measuring the weather and the temperature of the sea.",
+          text: "Its only resident is a weather buoy. It reports the weather and how warm the sea is.",
         },
         {
-          title: "A map error",
-          text: "When an app doesn't know where something is, it often puts it at 0, 0. So a lot of data piles up there.",
+          title: "Lots of visitors",
+          text: "When an app doesn't know where something is, it sends it to 0, 0. That makes it one of the busiest spots on the map.",
         },
       ],
       theme: {
