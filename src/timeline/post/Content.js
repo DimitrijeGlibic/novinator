@@ -13,7 +13,13 @@ const Content = ({ title, slides, theme }) => {
   };
 
   return (
-    <Swiper spaceBetween={0} slidesPerView={1} style={{height: '100%'}}>
+    <Swiper
+      spaceBetween={0}
+      slidesPerView={1}
+      // Open a post at a given slide with ?slide=2
+      initialSlide={Number(new URLSearchParams(window.location.search).get("slide")) || 0}
+      style={{ height: "100%" }}
+    >
       <SwiperSlide>
         <FirstSlide title={title} theme={theme} />
       </SwiperSlide>
